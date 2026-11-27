@@ -150,6 +150,55 @@ export function renderFooter(): string {
           </div>
         </div>
 
+        <!-- Studio Signature Card (tahat.) -->
+        <div class="mt-8 rounded-2xl bg-[#111114] border border-white/10 px-6 py-6 sm:px-8 sm:py-7 shadow-[0_8px_30px_rgba(0,0,0,0.35)]">
+          <!-- Top Recognition Line -->
+          <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-[13px] font-medium text-neutral-300 pb-5 border-b border-white/10">
+            <span class="inline-flex items-center gap-1.5">
+              <span aria-hidden="true">🏆</span>
+              <span>Award-Winning Design</span>
+            </span>
+            <span class="text-neutral-600 hidden sm:inline">|</span>
+            <span class="inline-flex items-center gap-1.5">
+              <span aria-hidden="true">🇩🇿</span>
+              <span>Made in Algeria</span>
+            </span>
+          </div>
+
+          <!-- Studio Identity & WhatsApp CTA -->
+          <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-5 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+              <div class="bg-black rounded-xl px-3.5 py-2 border border-white/10 flex items-center justify-center shrink-0">
+                <img
+                  src="/images/tahat-logo.jpg"
+                  alt="tahat. Studio Logo"
+                  class="h-8 sm:h-9 w-auto object-contain"
+                  loading="lazy"
+                />
+              </div>
+              <div>
+                <div class="font-headline font-bold text-base text-white tracking-tight flex items-center justify-center sm:justify-start gap-1">
+                  <span>tahat.</span>
+                  <span class="text-[11px] font-sans font-medium text-neutral-400">Studio</span>
+                </div>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Premium Web Experiences Since 2023
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="https://wa.me/213552864430"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-black hover:bg-[#1D4ED8] hover:text-white font-headline font-bold text-xs uppercase tracking-wider transition-colors duration-200 shrink-0"
+            >
+              <span>Visit Studio</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
       </div>
     </footer>
   `;

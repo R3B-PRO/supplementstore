@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="bfBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d10"/>
+      <stop offset="50%" stop-color="#08080a"/>
+      <stop offset="100%" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="diagBeam1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="46%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="54%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="diagBeam2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Matte Black Base -->
+  <rect width="640" height="640" fill="url(#bfBase)"/>
+
+  <!-- Sleek Diagonal Metallic Light Beams -->
+  <polygon points="-100,220 280,-100 410,-100 -100,350" fill="url(#diagBeam1)"/>
+  <polygon points="120,640 640,120 640,260 260,640" fill="url(#diagBeam1)"/>
+  <polygon points="0,480 480,0 560,0 0,560" fill="url(#diagBeam2)"/>
+  <line x1="-20" y1="240" x2="260" y2="-40" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <line x1="180" y1="660" x2="660" y2="180" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+  <line x1="40" y1="660" x2="660" y2="40" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+  <!-- Halftone Dot Clusters -->
+  <g fill="#ffffff" fill-opacity="0.22">
+    <circle cx="24" cy="24" r="1.7"/><circle cx="36" cy="24" r="1.7"/><circle cx="48" cy="24" r="1.7"/><circle cx="60" cy="24" r="1.7"/>
+    <circle cx="24" cy="36" r="1.7"/><circle cx="36" cy="36" r="1.7"/><circle cx="48" cy="36" r="1.7"/><circle cx="60" cy="36" r="1.7"/>
+    <circle cx="24" cy="48" r="1.7"/><circle cx="36" cy="48" r="1.7"/><circle cx="48" cy="48" r="1.7"/><circle cx="60" cy="48" r="1.7"/>
+    <circle cx="24" cy="60" r="1.7"/><circle cx="36" cy="60" r="1.7"/><circle cx="48" cy="60" r="1.7"/><circle cx="60" cy="60" r="1.7"/>
+
+    <circle cx="570" cy="220" r="1.6"/><circle cx="582" cy="220" r="1.6"/><circle cx="594" cy="220" r="1.6"/><circle cx="606" cy="220" r="1.6"/>
+    <circle cx="570" cy="232" r="1.6"/><circle cx="582" cy="232" r="1.6"/><circle cx="594" cy="232" r="1.6"/><circle cx="606" cy="232" r="1.6"/>
+    <circle cx="570" cy="244" r="1.6"/><circle cx="582" cy="244" r="1.6"/><circle cx="594" cy="244" r="1.6"/><circle cx="606" cy="244" r="1.6"/>
+
+    <circle cx="20" cy="360" r="1.6"/><circle cx="32" cy="360" r="1.6"/><circle cx="44" cy="360" r="1.6"/>
+    <circle cx="20" cy="372" r="1.6"/><circle cx="32" cy="372" r="1.6"/><circle cx="44" cy="372" r="1.6"/>
+    <circle cx="20" cy="384" r="1.6"/><circle cx="32" cy="384" r="1.6"/><circle cx="44" cy="384" r="1.6"/>
+  </g>
+
+  <!-- Crisp Thin Circles & Triangles -->
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.6">
+    <circle cx="410" cy="105" r="28"/>
+    <circle cx="515" cy="410" r="24"/>
+    <circle cx="55" cy="595" r="26"/>
+    <polygon points="155,65 168,72 158,83"/>
+    <polygon points="130,175 144,180 134,191"/>
+    <polygon points="480,382 493,389 482,400"/>
+    <polygon points="155,585 169,593 156,605"/>
+    <polygon points="465,570 478,577 467,588"/>
+  </g>
+
+  <!-- Stacked Streetwear Typography (Matte Fill + Crisp Outline Variants) -->
+  <g font-family="Impact, Arial Black, sans-serif" font-weight="900" font-style="italic">
+    <!-- BE SEEN (Outlined) -->
+    <text x="235" y="42" font-size="26" transform="rotate(-6 235 42)" fill="none" stroke="#363640" stroke-width="1.6" letter-spacing="1">BE SEEN</text>
+
+    <!-- ADEM (Solid Dark Charcoal) -->
+    <text x="16" y="102" font-size="48" transform="rotate(-8 16 102)" fill="#24242b" letter-spacing="1">ADEM</text>
+    <text x="235" y="155" font-size="38" transform="rotate(-9 235 155)" fill="#212128" letter-spacing="1">ADEM</text>
+    <text x="530" y="145" font-size="42" transform="rotate(-7 530 145)" fill="#23232a" letter-spacing="1">ADEM</text>
+
+    <!-- BLACK / FRIDAY (Stacked 2-line) -->
+    <g transform="translate(465, 34) rotate(-8)">
+      <text x="0" y="22" font-size="34" fill="#25252d" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="52" font-size="34" fill="#25252d" letter-spacing="0.5">FRIDAY</text>
+    </g>
+    <g transform="translate(12, 178) rotate(-8)">
+      <text x="0" y="20" font-size="28" fill="#202028" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="46" font-size="28" fill="#202028" letter-spacing="0.5">FRIDAY</text>
+    </g>
+    <g transform="translate(365, 305) rotate(-8)">
+      <text x="0" y="20" font-size="28" fill="#222229" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="46" font-size="28" fill="#222229" letter-spacing="0.5">FRIDAY</text>
+    </g>
+    <g transform="translate(555, 325) rotate(-8)">
+      <text x="0" y="20" font-size="26" fill="#222229" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="44" font-size="26" fill="#222229" letter-spacing="0.5">FRIDAY</text>
+    </g>
+    <g transform="translate(22, 525) rotate(-8)">
+      <text x="0" y="24" font-size="34" fill="#24242c" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="54" font-size="34" fill="#24242c" letter-spacing="0.5">FRIDAY</text>
+    </g>
+    <g transform="translate(535, 540) rotate(-8)">
+      <text x="0" y="22" font-size="30" fill="#24242c" letter-spacing="0.5">BLACK</text>
+      <text x="0" y="48" font-size="30" fill="#24242c" letter-spacing="0.5">FRIDAY</text>
+    </g>
+
+    <!-- LEGEND (Outlined) -->
+    <text x="12" y="286" font-size="30" transform="rotate(-7 12 286)" fill="none" stroke="#363640" stroke-width="1.6" letter-spacing="1">LEGEND</text>
+    <text x="535" y="255" font-size="30" transform="rotate(-7 535 255)" fill="none" stroke="#34343e" stroke-width="1.6" letter-spacing="1">LEGEND</text>
+    <text x="215" y="485" font-size="28" transform="rotate(-7 215 485)" fill="none" stroke="#34343e" stroke-width="1.6" letter-spacing="1">LEGEND</text>
+    <text x="435" y="635" font-size="28" transform="rotate(-7 435 635)" fill="none" stroke="#34343e" stroke-width="1.6" letter-spacing="1">LEGEND</text>
+
+    <!-- Lower ADEM Marks -->
+    <text x="38" y="438" font-size="40" transform="rotate(-8 38 438)" fill="#222229" letter-spacing="1">ADEM</text>
+    <text x="200" y="575" font-size="36" transform="rotate(-8 200 575)" fill="#222229" letter-spacing="1">ADEM</text>
+    <text x="380" y="535" font-size="32" transform="rotate(-8 380 535)" fill="#23232b" letter-spacing="1">ADEM</text>
+    <text x="280" y="638" font-size="38" transform="rotate(-8 280 638)" fill="#212128" letter-spacing="1">ADEM</text>
+  </g>
+</svg>

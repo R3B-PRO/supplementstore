@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'futura-pt-condensed';
+  src: url('/fonts/futura-pt-condensed-800.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'futura-pt-condensed';
+  src: url('/fonts/futura-pt-condensed-800.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'futura-pt-condensed';
+  src: url('/fonts/futura-pt-condensed-800.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'futura-pt-condensed';
+  src: url('/fonts/futura-pt-condensed-800.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-headline: "futura-pt-condensed", "Barlow Condensed", sans-serif;
+  --font-condensed: "futura-pt-condensed", "Barlow Condensed", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --color-brand-red: #ff4757;
+  --color-brand-coral: #ff5252;
+  --color-brand-dark: #0a0a0c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+  }
+
+  body {
+    background-color: #0b0b0d;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Typography Utilities (Exact match to Ghost Lifestyle futura-pt-condensed) */
+.font-headline {
+  font-family: 'futura-pt-condensed', 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.font-condensed {
+  font-family: 'futura-pt-condensed', 'Barlow Condensed', sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Refined Luxury Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272f;
+  border-radius: 9999px;
+  transition: background 0.3s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e5ff00;
+  box-shadow: 0 0 10px rgba(229, 255, 0, 0.6);
+}
+
+/* ==========================================================================
+   Smooth Premium Scroll Reveal & Micro-Interactions (Hardware-Accelerated)
+   ========================================================================== */
+.reveal-init {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-init.is-revealed {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Stagger delay utilities for grids & lists */
+.stagger-1 { transition-delay: 50ms; }
+.stagger-2 { transition-delay: 100ms; }
+.stagger-3 { transition-delay: 150ms; }
+.stagger-4 { transition-delay: 200ms; }
+
+/* Text glow & shadow for hero headlines */
+.hero-text-shadow {
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.7), 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.subtle-card-shadow {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8);
+}
+
+/* Mobile Navigation Links strictly visible as black */
+.mobile-nav-link {
+  color: #111111 !important;
+}
+.mobile-nav-link:hover {
+  color: #ff4757 !important;
+}
+
+/* ==========================================================================
+   Top Black Announcement Bar: Smooth Bilingual Vertical Ticker (EN <-> AR)
+   ========================================================================== */
+@keyframes announcementSlideEn {
+  0%, 42% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  48%, 92% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  98%, 100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes announcementSlideAr {
+  0%, 42% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  48%, 92% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  98%, 100% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+}
+
+.announcement-item-en {
+  animation: announcementSlideEn 7s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.announcement-item-ar {
+  animation: announcementSlideAr 7s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* ==========================================================================
+   Universal Brands Infinite Marquee Belt (Smooth 60fps Hardware-Accelerated)
+   ========================================================================== */
+@keyframes brandsMarqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.brands-marquee-track {
+  animation: brandsMarqueeScroll 28s linear infinite;
+}
+
+.brands-marquee-track:hover {
+  animation-play-state: paused;
+}

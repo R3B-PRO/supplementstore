@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <radialGradient id="shdGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#000000" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonGreenTubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#65a30d"/>
+      <stop offset="25%" stop-color="#84cc16"/>
+      <stop offset="60%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#4d7c0f"/>
+    </linearGradient>
+    <linearGradient id="redLidG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b71321"/>
+      <stop offset="20%" stop-color="#ea2132"/>
+      <stop offset="50%" stop-color="#ff3b4d"/>
+      <stop offset="80%" stop-color="#ea2132"/>
+      <stop offset="100%" stop-color="#9b0e1a"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="200" cy="425" rx="135" ry="17" fill="url(#shdGreen)"/>
+
+  <g transform="translate(60, 50)">
+    <!-- Tub -->
+    <rect x="15" y="80" width="250" height="270" rx="14" fill="url(#neonGreenTubGrad)"/>
+
+    <!-- Radioactive sour ripples -->
+    <path d="M15 140 Q140 100 265 150 L265 290 Q140 320 15 280 Z" fill="#bef264" opacity="0.6"/>
+    <path d="M15 230 Q140 200 265 250 L265 350 L15 350 Z" fill="#365314" opacity="0.85"/>
+
+    <!-- Large ADEM Brand Logo -->
+    <g transform="translate(35, 175)">
+      <text x="0" y="55" font-family="'Barlow Condensed', Impact, sans-serif" font-style="italic" font-weight="900" font-size="68" fill="#111111" stroke="#ffffff" stroke-width="4" paint-order="stroke fill" letter-spacing="-1">ADEM</text>
+    </g>
+
+    <text x="40" y="275" font-family="'Barlow Condensed', sans-serif" font-weight="900" font-size="24" fill="#ffffff" letter-spacing="1">LEGEND® ALL OUT</text>
+    <text x="40" y="292" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="12" fill="#ecfccb" letter-spacing="1">EXTREME PRE-WORKOUT</text>
+
+    <!-- Warheads style Badge -->
+    <rect x="150" y="260" width="105" height="30" fill="#facc15" rx="4"/>
+    <text x="202" y="280" font-family="Impact, sans-serif" font-weight="900" font-size="13" fill="#dc2626" text-anchor="middle" letter-spacing="0.5">WARHEADS®</text>
+
+    <!-- Red Lid -->
+    <rect x="22" y="70" width="236" height="18" rx="4" fill="#e8e8ed"/>
+    <rect x="25" y="45" width="230" height="30" rx="6" fill="url(#redLidG)"/>
+  </g>
+</svg>

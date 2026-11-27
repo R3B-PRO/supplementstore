@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <radialGradient id="tubShadowBack" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#000000" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="whiteTubBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d6d6db"/>
+      <stop offset="15%" stop-color="#f5f5f7"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f0f0f4"/>
+      <stop offset="100%" stop-color="#c8c8cf"/>
+    </linearGradient>
+    <linearGradient id="redLidBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b71321"/>
+      <stop offset="20%" stop-color="#ea2132"/>
+      <stop offset="50%" stop-color="#ff3b4d"/>
+      <stop offset="80%" stop-color="#ea2132"/>
+      <stop offset="100%" stop-color="#9b0e1a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="200" cy="425" rx="135" ry="17" fill="url(#tubShadowBack)"/>
+
+  <!-- Tub Body -->
+  <g transform="translate(60, 50)">
+    <!-- White Tub Body Cylinder -->
+    <rect x="15" y="80" width="250" height="270" rx="14" fill="url(#whiteTubBack)"/>
+
+    <!-- Background Pattern on Back (Graffiti / Street art vibe like Ghost) -->
+    <path d="M15 130 Q140 110 265 140 L265 310 Q140 330 15 300 Z" fill="#ffffff" opacity="0.95"/>
+    <!-- Decorative side splatters matching Sour Strips -->
+    <path d="M15 140 L45 130 L40 260 L15 280 Z" fill="#2ed573" opacity="0.7"/>
+    <path d="M235 150 L265 160 L265 300 L240 290 Z" fill="#ff4757" opacity="0.7"/>
+    <circle cx="35" cy="290" r="12" fill="#fffa65" opacity="0.9"/>
+    <circle cx="245" cy="140" r="10" fill="#2ed573" opacity="0.8"/>
+
+    <!-- SUPPLEMENT FACTS TABLE BOX -->
+    <g transform="translate(35, 110)">
+      <!-- Main White Card -->
+      <rect x="0" y="0" width="210" height="215" rx="3" fill="#ffffff" stroke="#111111" stroke-width="2"/>
+      
+      <!-- Table Header -->
+      <rect x="0" y="0" width="210" height="24" fill="#111111"/>
+      <text x="8" y="17" font-family="'Barlow Condensed', Arial, sans-serif" font-weight="900" font-size="14" fill="#ffffff" letter-spacing="1">SUPPLEMENT FACTS</text>
+      
+      <!-- Servings Info -->
+      <text x="8" y="35" font-family="Arial, sans-serif" font-size="7.5" fill="#333333">Serving Size: 1 Scoop (14.5g)</text>
+      <text x="8" y="45" font-family="Arial, sans-serif" font-size="7.5" fill="#333333">Servings Per Container: 20</text>
+      <line x1="8" y1="49" x2="202" y2="49" stroke="#111111" stroke-width="3"/>
+      
+      <!-- Calories & DV line -->
+      <text x="8" y="58" font-family="Arial, sans-serif" font-weight="bold" font-size="7" fill="#111111">Amount Per Serving</text>
+      <text x="175" y="58" font-family="Arial, sans-serif" font-weight="bold" font-size="7" fill="#111111">% DV*</text>
+      <line x1="8" y1="62" x2="202" y2="62" stroke="#111111" stroke-width="1"/>
+      
+      <!-- Ingredients Rows -->
+      <!-- Row 1: Vitamin C -->
+      <text x="8" y="72" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">Vitamin C (Ascorbic Acid)</text>
+      <text x="132" y="72" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">500mg</text>
+      <text x="180" y="72" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">556%</text>
+      <line x1="8" y1="76" x2="202" y2="76" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Section: ADEM LEGEND® PUMP & FOCUS -->
+      <rect x="8" y="79" width="194" height="11" fill="#f4f4f4"/>
+      <text x="11" y="87" font-family="'Barlow Condensed', sans-serif" font-weight="bold" font-size="8" fill="#111111">ADEM LEGEND® ACTIVE MATRIX</text>
+      
+      <!-- Row 2: L-Citrulline -->
+      <text x="8" y="100" font-family="Arial, sans-serif" font-weight="bold" font-size="7.5" fill="#111111">L-Citrulline (Fermented)</text>
+      <text x="135" y="100" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">4,000mg</text>
+      <text x="188" y="100" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="104" x2="202" y2="104" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Row 3: Beta-Alanine -->
+      <text x="8" y="114" font-family="Arial, sans-serif" font-weight="bold" font-size="7.5" fill="#111111">Beta-Alanine</text>
+      <text x="135" y="114" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">3,200mg</text>
+      <text x="188" y="114" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="118" x2="202" y2="118" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Row 4: Betaine Anhydrous -->
+      <text x="8" y="128" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">Betaine Anhydrous</text>
+      <text x="135" y="128" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">2,500mg</text>
+      <text x="188" y="128" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="132" x2="202" y2="132" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Row 5: L-Tyrosine -->
+      <text x="8" y="142" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">L-Tyrosine</text>
+      <text x="135" y="142" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">1,000mg</text>
+      <text x="188" y="142" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="146" x2="202" y2="146" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Row 6: Natural Caffeine -->
+      <text x="8" y="156" font-family="Arial, sans-serif" font-weight="bold" font-size="7.5" fill="#111111">Natural Caffeine (Coffee Bean)</text>
+      <text x="142" y="156" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">250mg</text>
+      <text x="188" y="156" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="160" x2="202" y2="160" stroke="#e0e0e0" stroke-width="0.8"/>
+      
+      <!-- Row 7: AstraGin -->
+      <text x="8" y="170" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">AstraGin® Root Extract</text>
+      <text x="148" y="170" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">50mg</text>
+      <text x="188" y="170" font-family="Arial, sans-serif" font-size="7.5" fill="#111111">†</text>
+      <line x1="8" y1="174" x2="202" y2="174" stroke="#111111" stroke-width="1.5"/>
+      
+      <!-- Footer Note -->
+      <text x="8" y="184" font-family="Arial, sans-serif" font-size="5.5" fill="#666666">* Percent Daily Values are based on a 2,000 calorie diet.</text>
+      <text x="8" y="191" font-family="Arial, sans-serif" font-size="5.5" fill="#666666">† Daily Value not established. 100% Transparent Label.</text>
+      
+      <!-- Pill Badges -->
+      <rect x="8" y="196" width="42" height="11" rx="2" fill="#2ed573"/>
+      <text x="12" y="204" font-family="Arial, sans-serif" font-weight="bold" font-size="6" fill="#ffffff">VEGAN FRIENDLY</text>
+      
+      <rect x="54" y="196" width="34" height="11" rx="2" fill="#111111"/>
+      <text x="58" y="204" font-family="Arial, sans-serif" font-weight="bold" font-size="6" fill="#ffffff">SOY FREE</text>
+      
+      <rect x="92" y="196" width="38" height="11" rx="2" fill="#111111"/>
+      <text x="96" y="204" font-family="Arial, sans-serif" font-weight="bold" font-size="6" fill="#ffffff">GLUTEN FREE</text>
+
+      <rect x="134" y="196" width="40" height="11" rx="2" fill="#ff4757"/>
+      <text x="138" y="204" font-family="Arial, sans-serif" font-weight="bold" font-size="6" fill="#ffffff">SUGAR FREE</text>
+    </g>
+
+    <!-- Neck -->
+    <rect x="22" y="70" width="236" height="18" rx="4" fill="#e8e8ed"/>
+
+    <!-- Red Ribbed Lid -->
+    <rect x="18" y="25" width="244" height="50" rx="6" fill="url(#redLidBack)"/>
+    <rect x="18" y="25" width="244" height="8" rx="2" fill="#ff4d5e"/>
+    <line x1="30" y1="35" x2="30" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="50" y1="35" x2="50" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="70" y1="35" x2="70" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="90" y1="35" x2="90" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="110" y1="35" x2="110" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="130" y1="35" x2="130" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="150" y1="35" x2="150" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="170" y1="35" x2="170" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="190" y1="35" x2="190" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="210" y1="35" x2="210" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="230" y1="35" x2="230" y2="72" stroke="#870a14" stroke-width="2"/>
+    <line x1="250" y1="35" x2="250" y2="72" stroke="#870a14" stroke-width="2"/>
+  </g>
+</svg>

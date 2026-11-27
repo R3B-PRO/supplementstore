@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="100%" height="100%">
+  <defs>
+    <radialGradient id="hydShd" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hydGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="50%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="80" cy="142" rx="42" ry="7" fill="url(#hydShd)"/>
+
+  <!-- Pouch / Box -->
+  <rect x="44" y="32" width="72" height="104" rx="6" fill="url(#hydGrad)" stroke="#7e22ce" stroke-width="1"/>
+  
+  <!-- Electric Grape / Berry Waves -->
+  <path d="M44 58 Q80 46 116 62 L116 88 Q80 100 44 86 Z" fill="#a855f7" opacity="0.8"/>
+  <path d="M44 84 Q80 72 116 88 L116 112 Q80 122 44 110 Z" fill="#06b6d4" opacity="0.85"/>
+
+  <text x="80" y="68" font-family="'Barlow Condensed', Impact, sans-serif" font-weight="900" font-size="18" fill="#ffffff" text-anchor="middle" letter-spacing="-0.5">ADEM</text>
+  <text x="80" y="80" font-family="'Barlow Condensed', sans-serif" font-weight="900" font-size="8" fill="#facc15" text-anchor="middle" letter-spacing="1">HYDRATION</text>
+  
+  <!-- Stick Sticks detail -->
+  <rect x="52" y="94" width="56" height="13" fill="#ffffff" rx="2"/>
+  <text x="80" y="104" font-family="'Barlow Condensed', sans-serif" font-weight="900" font-size="7.5" fill="#3b0764" text-anchor="middle" letter-spacing="0.5">24-PACK STICKS</text>
+
+  <text x="80" y="124" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="8" fill="#38bdf8" text-anchor="middle">ZERO SUGAR</text>
+</svg>
